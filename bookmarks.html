@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bookmarks - Tourism Explorer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">🏛️ Tourism Explorer</h1>
+                <div class="nav-links">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="bookmarks.html" class="nav-link active">Bookmarks</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Bookmarks Page -->
+        <main class="bookmarks-page">
+            <div class="bookmarks-header">
+                <h1>My Bookmarked Sites</h1>
+                <a href="index.html" class="back-btn">← Back to Home</a>
+            </div>
+
+            <section class="bookmarks-container">
+                <div id="emptyState" class="empty-state">
+                    <div class="empty-icon">📑</div>
+                    <h2>No bookmarks yet</h2>
+                    <p>Start exploring tourism sites and bookmark your favorites!</p>
+                    <a href="index.html" class="explore-btn">Explore Now</a>
+                </div>
+
+                <div id="bookmarksList" class="sites-list" style="display: none;">
+                    <!-- Bookmarks will be populated here -->
+                </div>
+
+                <button id="clearAllBtn" class="clear-all-btn" style="display: none;">Clear All Bookmarks</button>
+            </section>
+        </main>
+    </div>
+
+    <script src="bookmarks.js"></script>
+</body>
+</html>

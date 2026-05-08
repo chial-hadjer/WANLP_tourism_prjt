@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Results - Tourism Explorer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+<body>
+    <div id="app">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">🏛️ Tourism Explorer</h1>
+                <div class="nav-links">
+                    <a href="index.html" class="nav-link">Home</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Results Page -->
+        <main class="results-page">
+            <div class="results-header">
+                <h1>Search Results</h1>
+                <a href="index.html" class="back-btn">← Back to Home</a>
+            </div>
+
+            <div class="results-container">
+                <!-- Map Section -->
+                <section class="map-section">
+                    <h2>Tourism Sites on Map</h2>
+                    <div id="map" class="map-container"></div>
+                </section>
+
+                <!-- Results Section -->
+                <section class="results-section">
+                    <div class="results-info">
+                        <h2>Discovered Sites</h2>
+                        <p id="resultCount" class="result-count"></p>
+                    </div>
+
+                    <div id="loadingSpinner" class="loading-spinner" style="display: none;">
+                        <div class="spinner"></div>
+                        <p>Loading results...</p>
+                    </div>
+
+                    <div id="errorMessage" class="error-message" style="display: none;"></div>
+
+                    <div id="sitesList" class="sites-list">
+                        <!-- Sites will be populated here -->
+                    </div>
+                </section>
+
+                <!-- Extracted Entities Section -->
+                <section class="entities-section">
+                    <h2>Extracted Entities</h2>
+                    <div id="entitiesList" class="entities-list">
+                        <!-- Entities will be populated here -->
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="api.js"></script>
+    <script src="results.js"></script>
+</body>
+</html>

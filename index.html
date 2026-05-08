@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourism Site Discovery - Explore Algeria</title>
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    
+    <style>
+        /* Ensuring the navbar stays above the map */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1100;
+            background: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+    </style>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.4.21/mammoth.browser.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+</head>
+<body>
+    <div id="app">
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="landing.html" class="logo" style="text-decoration: none; color: inherit;">🏛️ Tourism Explorer</a>
+                <div class="nav-links">
+                    <a href="index.html" class="nav-link active">Explore</a>
+                </div>
+            </div>
+        </nav>
+
+        <main class="homepage" id="homepage">
+            <section class="hero">
+                <div class="hero-content">
+                    <h1 class="hero-title">Discover Algerian Tourism Sites</h1>
+                    <p class="hero-subtitle">Enter any travel description or text, and our AI will extract and map tourism sites for you</p>
+                    
+                    <!-- Input Method Tabs -->
+                    <div class="input-tabs">
+                        <button type="button" class="tab-btn active" data-tab="text-input">📝 Text</button>
+                        <button type="button" class="tab-btn" data-tab="file-input">📁 File</button>
+                        <button type="button" class="tab-btn" data-tab="llm-input">🤖 AI Query</button>
+                    </div>
+
+                    <form id="searchForm" class="search-form search-form-large">
+                        <!-- Text Input Method -->
+                        <div id="text-input" class="input-method active">
+                            <textarea 
+                                id="searchInput" 
+                                class="search-textarea search-textarea-large" 
+                                placeholder="Enter your travel description or text... (e.g., 'I visited the ancient ruins near Tlemcen and saw the beautiful Casbah in Algiers.')"
+                                rows="16"
+                            ></textarea>
+                            <div class="input-stats">
+                                <span id="charCount">0 characters</span>
+                                <span id="wordCount">0 words</span>
+                            </div>
+                        </div>
+
+                        <!-- URL Input Method (DISABLED) -->
+                        <div id="url-input" class="input-method" style="display: none;">
+                            <input 
+                                type="url" 
+                                id="urlInput" 
+                                class="input-url" 
+                                placeholder="Enter a URL (e.g., https://example.com/travel-blog)"
+                            >
+                            <button type="button" id="fetchUrlBtn" class="fetch-url-btn">Fetch Content from URL</button>
+                        </div>
+
+                        <!-- File Input Method -->
+                        <div id="file-input" class="input-method">
+                            <div class="file-upload-area">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="17 8 12 3 7 8"></polyline>
+                                    <line x1="12" y1="3" x2="12" y2="15"></line>
+                                </svg>
+                                <p>Drop your file here or click to upload</p>
+                                <small>Supports .txt, .pdf, .docx</small>
+                                <input type="file" id="fileInput" class="file-input-hidden" accept=".txt,.pdf,.docx">
+                            </div>
+                        </div>
+
+                        <!-- AI Query Input Method -->
+                        <div id="llm-input" class="input-method">
+                            <div style="margin-bottom: 1rem; display: flex; flex-direction: column; gap: 0.75rem;">
+                                <input
+                                    type="text"
+                                    id="llmQuery"
+                                    class="search-textarea search-textarea-large"
+                                    placeholder="Ask the AI: e.g., 'Show me places near Constantine'"
+                                    style="height: 4rem;"
+                                >
+                                <button type="button" id="llmQueryBtn" class="search-btn">Ask AI Query</button>
+                                <div id="llmCountResult" style="font-size: 14px; color: #111827; font-weight: 600; min-height: 1.2rem;"></div>
+                                <div style="font-size: 13px; color: #4b5563; line-height: 1.4;">
+                                    Use natural language to find places, e.g., 'Roman ruins near Oran' or 'best museums in Algiers'.
+                                </div>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="search-btn" id="submitBtn">Extract Sites & View on Map</button>
+                    </form>
+                    
+                    <div class="loading-spinner" id="loadingSpinner" style="display: none;">
+                        <div class="spinner"></div>
+                        <p>Processing your text...</p>
+                    </div>
+                    
+                    <div class="error-message" id="errorMessage" style="display: none;"></div>
+                </div>
+            </section>
+
+            <div class="main-content-wrapper" style="max-width: 1200px; margin: 0 auto; padding: 0 1.5rem;">
+                
+                <section class="map-section" style="margin-top: 2rem;">
+                    <h2>Interactive Exploration</h2>
+                    <div style="display: flex; gap: 1.5rem; align-items: flex-start;">
+                        <!-- Filter Panel -->
+                        <div id="filterPanel" style="width: 280px; flex-shrink: 0; background: #f8f9fa; padding: 1.5rem; border-radius: 8px; max-height: 600px; overflow-y: auto; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                            <h3 style="margin-top: 0; margin-bottom: 1rem; font-size: 18px;">🔍 Browse Sites</h3>
+                            
+                            <!-- Search Bar -->
+                            <div style="margin-bottom: 1.5rem;">
+                                <label for="searchFilter" style="display: block; font-weight: 600; margin-bottom: 0.5rem; font-size: 14px;">Search by Name/Region:</label>
+                                <input 
+                                    type="text" 
+                                    id="searchFilter" 
+                                    placeholder="e.g., Casbah, Alger..." 
+                                    style="width: 100%; padding: 0.6rem; border: 1px solid #ddd; border-radius: 4px; font-size: 14px; box-sizing: border-box;"
+                                >
+                            </div>
+                            
+                            <!-- Type Filters -->
+                            <div style="margin-bottom: 1.5rem;">
+                                <label style="display: block; font-weight: 600; margin-bottom: 0.5rem; font-size: 14px;">📍 Type:</label>
+                                <div id="typeFilters" style="display: flex; flex-direction: column; gap: 0.5rem;">
+                                    <div style="color: #999; font-size: 13px;">Loading...</div>
+                                </div>
+                            </div>
+                            
+                            <!-- Epoque Filters -->
+                            <div style="margin-bottom: 1.5rem;">
+                                <label style="display: block; font-weight: 600; margin-bottom: 0.5rem; font-size: 14px;">🏛️ Epoque:</label>
+                                <div id="epoqueFilters" style="display: flex; flex-direction: column; gap: 0.5rem;">
+                                    <div style="color: #999; font-size: 13px;">Loading...</div>
+                                </div>
+                            </div>
+                            
+                            <!-- Action Buttons -->
+                            <div style="display: flex; gap: 0.8rem; flex-direction: column;">
+                                <button id="applyFilterBtn" style="padding: 0.7rem; background: #007bff; color: white; border: none; border-radius: 4px; font-size: 14px; font-weight: 600; cursor: pointer;">🔎 Apply Filters</button>
+                                <button id="clearFilterBtn" style="padding: 0.7rem; background: #6c757d; color: white; border: none; border-radius: 4px; font-size: 14px; font-weight: 600; cursor: pointer;">↻ Clear All</button>
+                                <button id="loadAllBtn" style="padding: 0.7rem; background: #28a745; color: white; border: none; border-radius: 4px; font-size: 14px; font-weight: 600; cursor: pointer;">📌 Load All Sites</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Map -->
+                        <div style="flex: 1; min-width: 0;">
+                            <div id="map" class="map-container"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="results-container" id="resultsContainer" style="display: none; margin-top: 2rem;">
+                    <section class="results-section">
+                        <div class="results-info">
+                            <h2>Discovered Sites</h2>
+                            <p id="resultCount" class="result-count"></p>
+                        </div>
+                        <div id="resultsSitesList" class="sites-list">
+                            </div>
+                    </section>
+
+                    <section class="entities-section">
+                        <h2>Extracted Entities</h2>
+                        <div id="entitiesList" class="entities-list">
+                            </div>
+                    </section>
+                </div>
+            </div>
+
+            <section class="features" id="featuresSection" style="margin-top: 4rem;">
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI-Powered Extraction</h3>
+                    <p>Advanced NER model extracts tourism sites from your text automatically</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🗺️</div>
+                    <h3>Interactive Maps</h3>
+                    <p>View discovered sites on an interactive Leaflet map with markers</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⭐</div>
+                    <h3>Ratings & Reviews</h3>
+                    <p>See user ratings and detailed descriptions of each site</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">❤️</div>
+                    <h3>Bookmark Sites</h3>
+                    <p>Save your favorite discoveries for future reference</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    
+    <script src="api.js"></script>
+    
+    <script src="results.js"></script>
+    
+    <script src="app.js"></script>
+
+    <!-- Debug script -->
+    <script src="debug_filters.js"></script>
+
+</body>
+</html>

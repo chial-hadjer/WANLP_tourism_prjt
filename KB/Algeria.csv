@@ -1,0 +1,254 @@
+id,name,epoque,type,ar_name,en_name,lat,lon,wilaya,also_called
+1,Le Jardin d'Essai du Hamma,colonial,jardin,حديقة التجارب بالحامة,Jardin d'essai,36.748,3.076,Alger,
+2,Basilique Notre-Dame d'Afrique,colonial,monument religieux,كنيسة السيدة الإفريقية,Basilica of Notre-Dame d'Afrique,36.80101,3.042597,Alger,
+3,Fort Santa Cruz,ottoman,fort,حصن سانتا كروز,Fort Santa Cruz,35.709191,-0.665317,Oran,
+4,Casbah d'Alger,ottoman,médina,قصبة الجزائر,Casbah of Algiers,36.78333,3.06028,Alger,"vieille ville, médina d'Alger"
+5,Palais des Rais,ottoman,palais,قصر الرياس,Palace of the Rais,36.788434,3.06398,Alger,"Bastion 23 , حصن 23"
+6,Mémorial du Martyr,contemporain,monument historique,مقام الشهيد,Martyrs' Memorial,36.74586516754929,3.069756049473467,Alger,sanctuaire du Martyr ou Maqam E’chahid
+7,Ruines Romaines de Djemila,romain,site archéologique,الآثار الرومانية بجميلة,Djemila Roman Ruins,36.31954926067682,5.736647331494728,Sétif,
+8,La Grande Poste d'Alger,colonial,monument historique,البريد المركزي بالجزائر,Algiers Great Post Office,36.773096,3.059435,Alger,Algiers Central Post Office
+9,site archéologique de Tipasa,romain,site archéologique,الحظيرة الأثرية لتيبازة,Tipasa Archaeological Park,36.591859,2.449436,Tipaza,"Tipasa de Maurétanie, تيبازة الموريطنية ,Tipaza ruines romaines de tipaza"
+10,Chapelle de Santa Cruz,colonial,monument religieux,كنيسة سانتا كروز,Santa Cruz Chapel,35.7098,-0.66335,Oran,
+11,Les Grottes de Beni Add,préhistorique,site naturel,مغارات بني عاد,Beni Add Caves,34.853714,-1.205814,Tlemcen,
+12,La Rue Didouche Mourad,colonial,site urbain,شارع ديدوش مراد,Didouche Mourad Street,36.7656,3.05079,Alger,
+13,Musée National du Bardo,ottoman,musée,المتحف الوطني باردو,National Museum of Bardo,36.76027778,3.04638889,Alger,
+14,Park Mall Sétif,contemporain,centre commercial,بارك مول سطيف,Park Mall Setif,36.19082295,5.4092021044758,Sétif,
+15,Basilique Saint Augustin,colonial,monument religieux,كنيسة القديس أوغسطين,Saint Augustin Basilica,36.881839,7.744811,Annaba,بازيليكا القديس أوغسطينوس
+16,Palais El Mechouar,médiéval,palais,قصر المشور,El Mechouar Palace,34.8809484,-1.3085854,Tlemcen,
+17,musée national des Beaux-Arts d'Alger,colonial,musée,المتحف الوطني للفنون الجميلة,National Museum of Fine Arts of Algiers,36.746,3.0724,Alger,
+18,musée national des antiquités et des arts islamiques,colonial,musée,المتحف الوطني للاثار القديمة و الفنون الاسلامية,Museum of Antiquities,36.7624602,3.0458834,Alger,
+19,musée central de l 'Armée,contemporain,musée,المتحف المركزي للجيش الجزائري,Central Army Museum,36.74199079236069,3.070249432396904,Alger,متحف الجيش
+20,La Cathédrale du Sacré-Cœur,colonial,monument religieux,كاتدرائية القلب الأقدس,Cathedral of the Sacred Heart of Jesus,35.79375934247885,-0.6150816671117406,Alger,
+21,Monastère de Tibhirine,colonial,monument religieux,دير تيبحيرين,Tibhirine Monastery,36.29405,2.71385,Médéa,Abbaye Notre-Dame de l'Atlas
+22,Ghoufi,préhistorique,site naturel,غوفي,Ghoufi,35.058052,6.168609,Batna,
+23,Mosquée Ketchaoua,ottoman,monument religieux,مسجد كتشاوة,Ketchaoua Mosque,36.785,3.060556,Alger,
+24,Le Port de Sidi Fredj,contemporain,site urbain,ميناء سيدي فرج,Sidi Fredj Port,36.764054,2.843914,Alger,
+25,Plage de Hadjadj,médiéval,plage,شاطئ حجاج,Hadjadj Beach,35.783333,-0.166667,Mostaganem,
+26,Musée des Ruines d'Hippone,romain,musée,متحف آثار هيبون,Hippone Ruins Museum,36.9,7.766667,Annaba,
+27,Mosquée Sidi Boumediene,médiéval,monument religieux,مسجد سيدي بومدين,Sidi Boumediene Mosque,34.8778,-1.289583,Tlemcen,
+28,Parc National de Chréa,contemporain,parc national,الحظيرة الوطنية الشريعة,Chréa National Park,36.4,2.866667,Blida,
+29,Djamaa al-Djedid,ottoman,monument religieux,الجامع الجديد,Djamaa al-Djedid,36.7849,3.06301,Alger,
+30,Promenade des Sablettes,colonial,site urbain,كورنيش الصابلات,Sablettes Promenade,36.733333,3.133333,Alger,les sablettes
+31,Musée National des Arts et Traditions Populaires,contemporain,musée,المتحف الوطني للفنون والتقاليد الشعبية,National Museum of Popular Arts,36.786724,3.060963,Alger,
+32,Les Grottes Merveilleuses,préhistorique,site naturel,الكهوف العجيبة,Jijel Caves,36.816667,5.766667,Jijel,
+33,Madagh,contemporain,plage,شاطئ مداغ,Madagh Beach,35.631454,-1.066875,Oran,
+34,Phare du Cap Ivi,colonial,monument historique,منارة رأس إيفي,Cap Ivi Lighthouse,36.11278,0.22694,Mostaganem,
+35,Hammam Debagh,romain,site naturel,حمام دباغ,Hammam Debagh,36.459847,7.269393,Guelma,Hammam Meskhoutine
+36,Musée d'Art Moderne,contemporain,musée,متحف الفن الحديث,Museum of Modern Art of Algiers,36.7774468,3.057001,Alger,
+37,Musée Public National de Cherchell,romain,musée,المتحف العمومي الوطني بشرشال,Archaeological Museum of Cherchell,36.6074999,2.19005557,Tipaza,
+38,Fontaine Aïn El Fouara,colonial,monument historique,نافورة عين الفوارة,Ain El Fouara Fountain,36.189372,5.404909,Sétif,
+39,Kalâa des Béni Hammad,médiéval,site archéologique,قلعة بني حماد,Qal'at Bani Hammad,35.820895,4.789277,M'Sila,Al Qal'a of Beni Hammad
+40,Grande Mosquée de Tlemcen,médiéval,monument religieux,المسجد الكبير بتلمسان,Great Mosque of Tlemcen,34.883913028160265,-1.3104282444186255,Tlemcen,
+41,Cap Carbon,préhistorique,site naturel,رأس كربون,Cap Carbon,36.776301,5.105134,Béjaïa,
+42,Djamaa El Kebir d'Alger,médiéval,monument religieux,الجامع الكبير الجزائر,Djamaa El Kebir of Algiers,36.7348678,3.1434649,Alger,La Grande Mosquée d'Alger
+43,La Grande Synagogue d'Oran,colonial,monument religieux,معبد وهران العظيم,Great Synagogue of Oran,35.700044,-0.650167,Oran,"Abdallah Ibn Salam Mosque, la mosquée Abdallah ben Salam, مسجد عبد الله بن سلام"
+44,palais du Bey,ottoman,palais,قصر الباي,Bey's Palace,35.7054899,-0.6489236,Oran,Qasr el-Bey
+45,Villa Abd-el-Tif,colonial,monument historique,دار عبد اللطيف,Villa Abd-el-Tif,36.7450387,3.0733039,Alger,
+46,Musée Ahmed Zabana,contemporain,musée,متحف أحمد زبانة,Ahmed Zabana Museum,35.695874,-0.645318,Oran,musee national zabana
+47,Mosquée du 1er Novembre,contemporain,monument religieux,مسجد أول نوفمبر,1st November Mosque,35.545863,6.166871,Batna,المسجد الكبير 1 نوفمبر 1954
+48,Cascades de Kefrida,préhistorique,site naturel,شلالات كفريدة,Kefrida Waterfalls,36.570475,5.289992,Béjaïa,
+49,Zaouïa El-Hamel,ottoman,monument religieux,زاوية الهامل,Zaouia El-Hamel,35.133333,4.083333,M'Sila,
+50,Timgad,romain,site archéologique,تيمقاد,Timgad,35.487520901010456,6.467617274401696,Batna,Thamugadi
+51,Parc National de Theniet El Had,contemporain,parc national,الحظيرة الوطنية ثنية الحد,Theniet El Had National Park,35.666667,1.816667,Tissemsilt,الحديقة الوطنية لثنية الحد
+52,musée archéologique de Sétif,romain,musée,المتحف الأثري في سطيف,Sétif Archaeology Museum,36.191803718792,5.409916504088,Sétif,المتحف العمومي الوطني سطيف
+53,Casbah de Béjaïa,ottoman,médina,قصبة بجاية,Casbah of Béjaïa,36.751485,5.083808,Béjaïa,
+54,Mosquée du Pacha,ottoman,monument religieux,مسجد حسن الباشا,Pasha Mosque,35.705197,-0.650079,Oran,mosquée de Hassan Pacha
+55,Port de Stora,colonial,site urbain,ميناء ستورا,Stora Port,36.866667,6.9,Skikda,
+56,Arènes d'Oran,colonial,monument historique,حلبة وهران,Bullrings of Oran,35.685883,-0.666815,Oran,
+57,Bordj Tamentfoust,ottoman,fort,برج تامنتفوست,Bordj Tamentfoust,36.8058,3.2301,Boumerdes,fort Tamentfoust
+58,Mausolée Royal de Maurétanie,antique,site archéologique,الضريح الملكي الموريتاني,Royal Mausoleum of Mauretania,36.574722222222,2.5533333333333,Tipaza,
+59,Centre Commercial et de Loisirs d'Oran,contemporain,centre commercial,مركز التسوق والترفيه وهران,Oran Shopping & Leisure Center,35.63842535379279,-0.5893239654065422,Oran,Centre Commercial & de Loisirs Es-Senia
+60,mausolée de Sidi Abderrahmane Et-Thaâlibi,médiéval,monument religieux,زاوية سيدي عبد الرحمن الثعالبي,Mausoleum of Sidi Abderrahmane Et-Thaalibi,36.7879188,3.0599818,Alger,
+61,Port de la Madrague,contemporain,site urbain,ميناء المادراك,Madrague Port,36.800213,2.901421,Alger,
+62,Medracen,antique,site archéologique,إيمدغاسن,Madghacen,35.707275,6.434523,Batna,Imedghassen
+63,Kissir El Aouana,contemporain,site naturel,الحديقة الحيوانية كيسير,Kissir Animal Park,36.79074639666791,5.6635540635292285,Jijel,
+64,Grotte de Cervantes,colonial,site naturel,كهف سرفنتاس,Cave of Cervantes,36.7483,3.0668,Alger,cervantes
+65,Tikjda,contemporain,site naturel,تيكجدة,Tikjda,36.4491667,4.1277778,Bouira,
+66,Parc National El Kala,contemporain,parc national,الحظيرة الوطنية القالة,El Kala National Park,36.817,8.413,El Tarf,"محمية القالة الوطنية, الحديقة الوطنية القالة"
+67,Mosquée du Petit Lac,contemporain,monument religieux,مسجد البحيرة الصغيرة,Petit Lac Mosque,35.683581465516895,-0.6147354055264215,Oran,Mosquée Al-Houda
+68,Barrage de Taksebt,contemporain,site urbain,سد تاكسبت,Taksebt Dam,36.672853,4.121208,Tizi Ouzou,تاقسبت
+69,Théâtre Romain de Guelma,romain,site archéologique,المسرح الروماني بقالمة,Roman Theatre of Guelma,36.467207,7.43007,Guelma,
+70,Stade du 8 Mai 1945,contemporain,site urbain,ملعب 8 ماي 1945,8 May 1945 Stadium,36.186886,5.393123,Sétif,
+71,Cascades d'El-Ourit,préhistorique,site naturel,شلالات الأوريت,El Ourit Waterfalls,34.89,-1.32,Tlemcen,
+72,La Place de Skikda,colonial,site urbain,الساحة المركزية سكيكدة,Skikda Square,36.88366418565869,6.906443417912895,Skikda,
+73,Aquafortland,contemporain,parc d'attractions,أكوافورتلاند,Aquafortland,36.75745300588447,3.2197773023595837,Alger,
+74,Centre des Études Andalouses,contemporain,monument historique,مركز الدراسات الأندلسية,Andalusian Studies Center,34.880286769847686,-1.334208721820454,Tlemcen,
+75,Mosquée Ben Saadoun,ottoman,monument religieux,مسجد بن سعدون,Ben Saadoun Mosque,36.48594709510342,2.8338813128546394,Blida,
+76,City Center carrefour,contemporain,centre commercial,مركز سيتي سنتر التجاري,City Center Mall,36.729690914665106,3.1783726937514167,Alger,
+77,Thubursicum,romain,site archéologique,ثيبيرسيكوم,Thubursicum,36.28754462463475,7.936901359733183,Souk Ahras,Khamissa
+78,Plage du Cap Falcon,contemporain,plage,شاطئ كاب فالكون,Cap Falcon Beach,36.07019227533898,-0.8624272605727115,Oran,
+79,Gorges de la Chiffa,préhistorique,site naturel,مضايق الشفة,Chiffa Gorges,36.44199113462869,2.760658486400818,Blida,
+80,parc de Ben Aknoun,colonial,jardin,حديقة التسلية بن عكنون,Ben Aknoun Park,36.744444,3.008333,Alger,
+81,Ruines de Lambèse,romain,site archéologique,أطلال لمبازيس,Lambaesis Ruins,35.490184155539,6.2547558546066,Batna,tazoult
+82,Mausolée Sidi Yakoub,médiéval,monument religieux,ضريح سيدي يعقوب,Sidi Yakoub Mausoleum,36.46956236936702,2.822518604761674,Blida,
+83,Mosquée Hanafi,ottoman,monument religieux,المسجد الحنفي بالبليدة,El Hanafi Mosque,36.47092911078079,2.8288225651120347,Blida,
+84,Mosquée Abdelhamid Ben Badis,contemporain,monument religieux,مسجد عبد الحميد بن باديس,Abdelhamid Ben Badis Mosque,35.697673,-0.606081,Oran,
+85,Plage El Boukaa,contemporain,plage,شاطئ البقعة,Boukaa Beach,35.784294357353204,-0.8088308390861906,Oran,
+86,Parc National de Taza,colonial,parc national,الحديقة الوطنية تازة,Taza National Park,36.60655386034472,5.490782253039154,Jijel,
+87,Île de El Aouana,Miocene,site naturel,جزيرة العوانة,El Aouana Island,36.78531120992969,5.609761990917961,Jijel,"Grande Cavallo, île des rêves"
+88,Barrage de Ghrib,contemporain,site urbain,سد غريب,Ghrib Dam,36.163,2.561,Aïn Defla,
+89,Parc National de Tlemcen,contemporain,parc national,الحديقة الوطنية تلمسان,Tlemcen National Park,34.883,-1.3,Tlemcen,
+90,La Frégate,contemporain,plage,,fregate,36.78750547740646,3.2376474832469815,Alger,alger plage
+91,Opéra d'Alger Boualem Bessaih,contemporain,monument historique,أوبرا الجزائر بوعلام بسايح,Algiers Opera House Boualem Bessaih,36.7362016,2.9493141,Alger,
+92,Ruines de Madaure,romain,site archéologique,أطلال مادور,Madauros Ruins,36.09341497008262,7.827114226801752,Souk Ahras,
+93,Mostaland,contemporain,parc d'attractions,مستالاند,Mostaland,35.955793132441,0.0991824,Mostaganem,
+94,Lac Dhaya,Pliocene,site naturel,بحيرة الضاية,Dhaya Lake,36.3667940863659,2.69174747860004,Aïn Defla,
+95,Église Saint-Louis d'Oran,colonial,monument religieux,كنيسة سان لويس وهران,Saint Louis Church Oran,35.702788,-0.649256,Oran,
+96,Musée National du Moudjahid de Sétif,contemporain,musée,المتحف الولائي للمجاهد,Museum of the Moudjahid,36.18737848299883,5.405117569068818,Sétif,"Palais de Justice , Palace of Justice"
+97,Mosquée de Tobana,ottoman,monument religieux,مسجد طبنة,Tobna Mosque,35.936537374466575,0.0918607669326594,Mostaganem,
+98,Parc National du Djurdjura, contemporain,parc national,الحديقة الوطنية جرجرة,Djurdjura National Park,36.463,4.178,Bouira,
+99,Bibliothèque Nationale d'Algérie,contemporain,monument historique,المكتبة الوطنية الجزائرية,National Library of Algeria,36.75105,3.07356,Alger,
+100,Musée d'Art Moderne d'Oran,contemporain,musée,متحف الفن الحديث لوهران,Museum of Modern Art of Oran,35.702788,-0.649256,Oran,MAMO
+101,Jardin Public de Rouiba,contemporain,jardin,حديقة الرويبة العامة,Rouiba Public Garden,36.733333,3.283333,Alger,
+102,Théâtre National Algérien Mahieddine Bachtarzi,colonial,monument historique,المسرح الوطني الجزائري محي الدين بشطارزي,Algerian National Theatre Mahieddine Bachtarzi,36.78117,3.06031,Alger,
+103,Cap Bengut,antique,site naturel,رأس بنقوت,Cape Bengut,36.92194,3.89278,Béjaïa,"cap benngut, Rās Beni-Djennâd, Bordj Fnar"
+104,Stade Mustapha Tchaker,contemporain,site urbain,ملعب مصطفى تشاكر,Mustapha Tchaker Stadium,36.490278,2.846667,Blida,"Stade Mustapha chaker, Mustapha chaker stadium"
+105,Ksar Boussemghoun,médiéval,ksar,قصر بوسمغون,Ksar Boussemghoun,32.945634478227184,0.03133876404479803,El Bayadh,
+106,Plage Les Andalouses,contemporain,plage,شاطئ الأندلسيات,Andalouses Beach,35.70611511729265,-0.8937015569652392,Oran,
+107,Phare du Cap d'Aiguille,colonial,monument historique,منارة رأس الإبرة,Cap Aiguille Lighthouse,35.87583,-0.48861,Mostaganem,
+108,Château Neuf d'Oran,ottoman,fort,القصر الجديد وهران,New Castle of Oran,35.706261,-0.649790,Oran,
+109,Musée du Parc National de Chréa,contemporain,musée,متحف الحديقة الوطنية الشريعة,Chréa National Park Museum,36.4,2.866667,Blida,
+110,Cimetière Sidi Halou,ottoman,monument religieux,مقبرة سيدي حلّو,Sidi Halou Cemetery,34.88804,-1.30793,Tlemcen,"Cimetière Sidi Hallou, Sidi Hallou Cemetery"
+111,Musée du Moudjahid de Blida,contemporain,musée,متحف المجاهد لولاية البليدة,Museum of the Moudjahid of Blida Province,35.525363,6.197995,Batna,Mujahid Museum
+112,Palais de la Culture d'Alger,contemporain,monument historique,قصر الثقافة الجزائر,Palace of Culture Algiers,36.7375,3.08222,Alger,
+113,Ruisseau des Singes,colonial,site naturel,عنصر القردة,Monkeys Stream,36.4625,2.741111,Blida,"Monkeys Brook, Auberge du Ruisseau des Singes"
+114,Palais Aziza,ottoman,palais,قصر عزيزة,Aziza Palace,36.785045,3.061544,Alger,dar aziza
+115,La Fontaine d'Aucour,colonial,monument historique,نافورة أوكور,Aucour Fountain,35.33,6.683,Oum El Bouaghi,
+116,Centre Commercial Bab Ezzouar,contemporain,centre commercial,مركز باب الزوار التجاري,Bab Ezzouar Mall,36.712222222222,3.1966666666667,Alger,
+117,Deca Palm,contemporain,parc d'attractions,ديكا بالم,Deca Palm,36.7844513337413,3.322734790422558,Boumerdès,
+118,Musée d'Anthropologie et d'Art Traditionnel,contemporain,musée,متحف الأنثروبولوجيا والفن التقليدي,Museum of Anthropology and Traditional Art,34.675711,3.25431,Djelfa,
+119,Parc Zoologique de Djelfa,contemporain,parc zoologique,حديقة الحيوانات بالجلفة,Djelfa Zoo,34.657137,3.264806,Djelfa,
+120,Théâtre de Djelfa,contemporain,monument historique,مسرح الجلفة,Djelfa Theatre,34.658313,3.263631,Djelfa,
+121,Gravures Rupestres de Tin Taghirt,préhistorique,site archéologique,نقوش تين تغيرت,Tin Taghirt Rock Engravings,25.148761,8.505974,Illizi,"Tin Taghirt Petroglyphs, Tin Taghirt"
+122,Tassili N'Ajjer,préhistorique,site naturel,طاسيلي ناجر,Tassili n'Ajjer,25.813595,8.133856,Illizi,
+123,Ksar El Mihane,médiéval,ksar,قصر الميهان,El Mihan Fortified Village,24.547122,9.485134,Tamanrasset,
+124,Village de Ténéré,médiéval,village traditionnel,قرية تينيري,Tenere Village,24.471654,9.506447,Tamanrasset,
+125,Musée du Tassili,préhistorique,musée,متحف تاسيلي,Tassili Museum,24.554138,9.485951,Tamanrasset,
+126,Tadrart,préhistorique,site naturel,قرية تدرارت,Tadrart Village,24.481223,9.506624,Tamanrasset,
+127,Parc d'Attractions de Bordj Bou Arréridj,contemporain,parc d'attractions,حديقة التسلية ببرج بوعريريج,Bordj Bou Arréridj Amusement Park,36.064622,4.777486,Bordj Bou Arréridj,
+128,Bordj El Mokrani,ottoman,fort,برج المقراني,Bordj El Mokrani,36.072497,4.761545,Bordj Bou Arréridj,"El Mokrani Fort, Château d'El Mokrani"
+129,Musée de l'Artisanat,contemporain,musée,متحف الحرف التقليدية,Museum of Handicrafts,36.069707,4.763208,Bordj Bou Arréridj,Craft Museum
+130,Gravures Rupestres d'El Guicha,préhistorique,site archéologique,نقوش القيشة,El Guicha Rock Engravings,33.964195,2.134334,Laghouat,El Ghicha
+131,Vieux Ksar de Laghouat,médiéval,ksar,القصر القديم للأغواط,Old Ksar of Laghouat,33.807341,2.883989,Laghouat,
+132,Zaouia Tidjania,ottoman,monument religieux,الزاوية التجانية,Tidjania Zaouia,33.795338,2.305927,Laghouat,
+133,Dolmens de Sigus,préhistorique,site archéologique,الدولمينات بسيقوس,Dolmens of Sigus,36.071093,6.783293,Oum El Bouaghi,
+134,Musée du Moudjahid de Batna,contemporain,musée,متحف المجاهد باتنة,Museum of the Moudjahid of Batna,35.868106,7.112554,Batna,
+135,Nécropole Mégalithique de Sigus,préhistorique,site archéologique,الجبانة الميغاليثية بسيقوس,Megalithic Necropolis of Sigus,36.117872,6.797906,Oum El Bouaghi,
+136,Site de Gadiaufala,romain,site archéologique,موقع غاديوفالا,Site of Gadiaufala,36.087877,7.262006,Oum El Bouaghi,Ksar Sbahi
+137,Théâtre Régional d'Oum El Bouaghi,contemporain,monument historique,المسرح الجهوي لأم البواقي,Regional Theater of Oum El Bouaghi,35.798263,7.392012,Oum El Bouaghi,
+138,Fort Mersa El Kharez,ottoman,fort,حصن مرسى الخارز,Mersa El Kharez Fort,36.898046,8.439663,El Tarf,
+139,Mosquée Abderrahman Ibn Sakhre,médiéval,monument religieux,مسجد عبد الرحمن بن صخرة,Abderrahman Ibn Sakhre Mosque,27.669757,-8.14816,Tindouf,
+140,Zaouïa El Mokhtar Bellameche,ottoman,monument religieux,زاوية المختار بلعيش,Zaouïa El Mokhtar Bellameche,27.672011,-8.152324,Tindouf,Mokhtar Bellameche Zaouia
+141,Vieux Ksar de Kenadsa,médiéval,ksar,قصر القنادسة,The Old Ksar of Kenadsa,31.556076,-2.438237,Béchar,
+142,Vieux Ksar de Taghit,médiéval,ksar,قصر تاغيت,THe Old Ksar of Taghit,30.92298,-2.031566,Béchar,
+143,Vieux Ksar de Béni Abbès,médiéval,ksar,القصر القديم ببني عباس,The Old Ksar of Beni-Abbes,30.123058,-2.173373,Béchar,
+144,Musée de Béchar,contemporain,musée,متحف بشار,Bechar Museum,31.591586,-2.242248,Béchar,"Musée de la guerre, متحف المجاهد"
+145,Musée de Béni Abbès,contemporain,musée,متحف بني عباس,Beni Abbes Museum,30.129131,-2.176237,Béchar,
+146,Musée de Kenadsa,contemporain,musée,متحف القنادسة,Kenadsa Museum,31.553877,-2.426457,Béchar,
+147,Hammam Essalihine,romain,site archéologique,حمام الصالحين,Hammam Essalihine,35.440174,7.084656,Khenchela,Aquae Flavianae
+148,Ksar El Djazia,médiéval,ksar,قصر الجزية,Djazia's Fortress,35.322227,7.234978,Khenchela,"Mausolée de Cédais, Tombeau de Cédias"
+149,Village de Taberdga,médiéval,village traditionnel,قرية تبردقة,Taberdga,35.022134,7.020261,Khenchela,
+150,Foris,romain,site archéologique,فوريس,Foris,35.092096,7.195846,Khenchela,
+151,Grotte de Djellal,préhistorique,site naturel,كهف جلال,Djellal Cave,34.92443,6.900634,Khenchela,
+152,Hanchir Al Tabrouri,romain,site archéologique,الموقع الاثري هنشير التبروري,Hanchir Al Tabrouri,35.368744,7.283152,Khenchela,
+153,Ksar Baghaï,antique,ksar,قصر بغاي,Baghaï Fortress,35.539678,7.120635,Khenchela,"Palais de la Kahina, قصر الكاهنة, Bagai"
+154,Musée National Public Frères Martyrs Boulaâziz,contemporain,musée,المتحف الوطني العمومي للاخوة بولعزيز,National Public Museum of the Boulaziz Brothers,35.430876,7.146677,Khenchela,Musée National Public de Khenchela
+155,Théâtre de Plein Air,contemporain,monument historique,مسرح الهواء الطلق,Open air theatre,35.432328,7.133435,Khenchela,
+156,Le site archéologique Tibaylaine,romain,site archéologique,الموقع الأثري تبعليين,The Archaeological site of Tibaylaine,35.03526,6.791738,Khenchela,
+157,Le site archéologique des tombes Funéraires Mégalithiques El Ketfe,préhistorique,site archéologique,الموقع الأثري للقبور الجنائزية الميغاليثية الكتف,The Archaeological site of El Ktfe Megalithic Funerary tombs,35.490486,7.265679,Khenchela,
+158,Village de Djellal,médiéval,village traditionnel,قرية جلال,Djellal Town,34.881897,6.853452,Khenchela,
+159,Village de Tizgrarine,médiéval,village traditionnel,قرية تيزقرارين,Tizgrarine Town,34.822858,6.79505,Khenchela,
+160,Ksar Tamerna Kedima,médiéval,ksar,قصر تمرنة,Ksar Tamerna,33.460341,5.962682,El Oued,
+161,Le Hoggar,préhistorique,site naturel,جبال الهڨار,Hoggar Mountains,23.289792,5.536386,Tamanrasset,
+162,Assekrem,précambrien,site naturel,أسكرام,Assekrem,23.304722,6.324444,Tamanrasset,
+163,Le Ksar de Mestaoua,médiéval,ksar,قصر مستاوة,Ksar Mestaoua,33.106892,6.067423,Touggourt,
+164,Parc d'Attractions Ouled El Hadj Ahmed,contemporain,parc d'attractions,حديقة التسلية أولاد الحاج أحمد,Ouled El Hadj Ahmed Amusement Park,33.068589,6.033472,Touggourt,
+165,Le Ksar de Ouargla,médiéval,ksar,قصر ورقلة,Ksar Ouargla,31.967982,5.327253,Ouargla,
+166,Le Ksar de Tamacine,médiéval,ksar,قصر تماسين,Ksar Tamacine,33.016952,6.019556,Touggourt,
+167,Musée du Moudjahid de Touggourt,contemporain,musée,متحف المجاهد بتقرت,The Touggourt Mujahid Museum,33.105753,6.06971,Touggourt,
+168,Parc des Reptiles,contemporain,parc zoologique,حديقة الزواحف,Reptile Park,32.440378,3.715615,Ghardaïa,
+169,Arche de Noé,contemporain,parc zoologique,سفينة نوح,Noah's Ark,32.477201,3.735735,Ghardaïa,
+170,Musée du Moudjahid de Ghardaïa,contemporain,musée,متحف المجاهد بغرداية,Mujahid Museum of Ghardaïa,32.268873,3.631641,Ghardaïa,
+171,Musée Public National d'El Meniaa,contemporain,musée,المتحف العمومي الوطني بالمنيعة,National Public Museum of El Menia,30.583756,2.884603,El Menia,
+172,Remparts de Béni Isguen,médiéval,site archéologique,أسوار قصر بني يزقن,Ramparts of Beni Isguen,32.473037,3.695472,Ghardaïa,"Fortified Walls of Beni Isguen, Remparts de Beni-Isguen, Beni Isguen defensive walls"
+173,Vallée du M'Zab,médiéval,site archéologique,وادي مزاب,M'zab Valley,32.483836,3.682861,Ghardaïa,
+174,Pic des Singes,prehistoric,site naturel,قمة القردة,Monkeys Peak,36.769559,5.096284,Béjaïa,"Cap des Singes, Ruisseau des Singes"
+175,La grotte des ours,préhistorique,site naturel,كهف الدببة,The Bear Cave,36.381307°,6.617954°,Constantine,
+176,La grotte des mouflons,préhistorique,site naturel,مغارة الأروية,The Mouflon Cave,36.375800°,6.613644°,Constantine,
+177,La grotte des pigeons,néolithique,site naturel,كهف الحمام,The Pigeon Cave,36.372299°,6.614277°,Constantine,
+178,Le site de Tiddis,romain,site archéologique,تيديس,Tiddis Website,36.462608°,6.482986°,Constantine,
+179,Le cimetière de Bounouara,préhistorique,site archéologique,مقبرة بونوارة,Bounouara Cemetery,36.184249°,6.716637°,Constantine,
+180,Le mausolée de Massinissa,numide,monument historique,ضريح ماسينيسا,Massinissa's Mausoleum,36.272222°,6.725133°,Constantine,
+181,Le temple d'El Hofra,punique,site archéologique,معبد الحفرة,El Hofra Temple,36.353066°,6.612879°,Constantine,
+182,L'Aqueduc Romain,romain,site archéologique,الأقواس الرومانية,The Roman Aqueduct,36.351485°,6.615120°,Constantine,
+183,Le tombeau de Youlious,romain,monument historique,ضريح لوليوس,The Tomb of Youlious,36.490467°,6.483555°,Constantine,
+184,Les bains de César,romain,site archéologique,حمامات القيصر,The Baths of Caesar,36.366475°,6.615337°,Constantine,
+185,La vieille ville,ottoman,médina,المدينة العتيقة,The Old Town,36.368661°,6.611713°,Constantine,"السويقة, souika"
+186,Le palais du Ahmed Bey,ottoman,palais,قصر أحمد باي,The Ahmed Bey Palace,36.367894°,6.611469°,Constantine,
+187,Le tombeau de Sidi M'Hammed Loghrab,ottoman,monument religieux,ضريح سيدي محمد الغراب,The Tomb of Sidi M'Hammed Loghrab,36.357092°,6.639027°,Constantine,
+188,Le pont de Bab El Kantara,colonial,monument historique,جسر باب القنطرة,Bab El Kantara Bridge,36.369019°,6.618482°,Constantine,
+189,Le pont Sidi M'cid,colonial,monument historique,جسر سيدي مسيد,Sidi M'cid Bridge,36.372563°,6.614367°,Constantine,
+190,Le pont Sidi Rached,colonial,monument historique,جسر سيدي راشد,Sidi Rached Bridge,36.362444°,6.613688°,Constantine,
+191,Le pont Mellah Slimane,colonial,monument historique,جسر ملاح سليمان,Mellah Slimane Bridge,36.366399°,6.615163°,Constantine,
+192,Le pont des chutes,colonial,monument historique,جسر الشلالات,The Falls Bridge,36.373050°,6.611215°,Constantine,
+193,Le pont du diable,ottoman,monument historique,جسر الشيطان,The Devil's Bridge,36.361849°,6.613336°,Constantine,
+194,Le pont du Mdjez El Ghenem,colonial,monument historique,جسر مجاز الغنم,Mdjez El Ghenem Bridge,36.354029°,6.616023°,Constantine,
+195,Le pont Salah Bey,contemporain,infrastructure,جسر صالح باي,Salah Bey Bridge,36.357670°,6.614749°,Constantine,
+196,L'ascenseur de Sidi M'cid,colonial,monument historique,مصعد سيدي مسيد,The Sidi M'cid Elevator,36.366320°,6.614808°,Constantine,
+197,Le chemin des touristes,colonial,site naturel,درب السياح,The Tourist Trail,36.373258°,6.613632°,Constantine,
+198,Le monument aux morts,colonial,monument historique,نصب الأموات,The War Memorial,36.375305°,6.613607°,Constantine,
+199,La statue de la paix,colonial,monument religieux,تمثال سيدة السلام,The Statue of Peace,36.380676°,6.618362°,Constantine,"sainte Marie, مريم العذراء"
+200,La statue de Constantin,romain,monument historique,تمثال قسطنطين,The Statue of Constantine,36.367397°,6.618445°,Constantine,
+201,Place 1er novembre ,ottoman,site urbain,ساحة لا بريش,Place 1er November 'La Brèche',36.364914°,6.608423°,Constantine,la brèche
+202,Les bains de Sidi Mimoune,ottoman,site naturel,حمامات سيدي ميمون,The Sidi Mimoune Baths,36.371533°,6.609493°,Constantine,
+203,Lieu de martyre de Meriem Bouatoura,contemporain,site historique,مكان استشهاد مريم بوعتورة,Martyrdom Site of Meriem Bouatoura,36.3615935°,6.610354°,Constantine,
+204,La prison d'El Koudia,colonial,monument historique,سجن الكدية,El Koudia Prison,36.358898°,6.606082°,Constantine,
+205,Les moulins Lavie,colonial,site peri-urbain,مطاحن لافي,Lavie Mills,36.372477°,6.609516°,Constantine,système hydroéléctrique
+207,La maison de la culture Mohammed Laid El Khalifa,contemporain,espace culturel,دار الثقافة محمد العيد آل خليفة,Mohammed Laid El Khalifa Cultural Centre,36.363768°,6.608257°,Constantine,
+208,Palais de la culture Malek Haddad,contemporain,espace culturel,قصر الثقافة مالك حداد,Malek Haddad Palace of Culture,36.351554°,6.609403°,Constantine,
+209,Le centre culturel islamique,contemporain,monument religieux,المركز الثقافي الإسلامي,The Islamic Cultural Center,36.369632°,6.616324°,Constantine,
+210,Le centre culturel Ibn Badis,contemporain,monument religieux,المركز الثقافي عبد الحميد بن باديس,Ibn Badis Cultural Center,36.364496°,6.610443°,Constantine,
+211,La Medersa,colonial,musée,المدرسة,The Mederssa,36.366601°,6.614796°,Constantine,دار الإبداع
+212,Musée public national Cirta,colonial,musée,المتحف العمومي الوطني سيرتا,Cirta National Public Museum,36.362884°,6.607309°,Constantine,
+213,Musée du Moudjahid,contemporain,musée,متحف المجاهد,Moudjahid Museum,36.350140°,6.621124°,Constantine,
+214,Théâtre régional Mohammed Tahar Fergani,colonial,monument historique,المسرح الجهوي محمد الطاهر الفرقاني,Mohammed Tahar Fergani Regional Theater,36.36523°,6.6100635°,Constantine,
+215,Salle des expositions Ahmed Bey,contemporain,espace culturel,قاعة العروض الكبرى أحمد باي,Ahmed Bey Exhibition Hall,36.295015°,6.623538°,Constantine,Zénith
+216,Université Frères Mentouri Constantine 1,contemporain,universite,جامعة الإخوة منتوري قسنطينة 1,Frères Mentouri Constantine 1 University,36.338594°,6.622744°,Constantine,
+217,Université Abdelhamid Mehri Constantine 2,contemporain,universite,جامعة عبد الحميد مهري قسنطينة 2,Abdelhamid Mehri Constantine 2 University,36.246049°,6.570006°,Constantine,
+218,Université Salah Boubnider Constantine 3,contemporain,universite,جامعة صالح بوبنيدر قسنطينة 3,Salah Boubnider Constantine 3 University,36.277801°,6.588186°,Constantine,
+219,Université islamique Emir Abdelkader,contemporain,universite,جامعة الأمير عبد القادر,Emir Abdelkader Islamic University,36.349099°,6.604082°,Constantine,
+220,La bibliothèque principale de lecture publique de Constantine,contemporain,site urbain,المكتبة الرئيسية للمطالعة العمومية قسنطينة,The Main Public Library of Constantine,36.365707°,6.616861°,Constantine,
+221,Centre culturel français,colonial,espace culturel,المركز الثقافي الفرنسي,French Cultural Center,36.360877°,6.606394°,Constantine,ccf
+222,La mosquée Emir Abdelkader,contemporain,monument religieux,مسجد الأمير عبد القادر,The Emir Abdelkader Mosque,36.349099°,6.604082°,Constantine,
+223,La grande mosquée,médiéval,monument religieux,الجامع الكبير,The Great Mosque,36.366123°,6.6124°,Constantine,Djamâa El Kebir
+224,La mosquée Souk El Ghzel,ottoman,monument religieux,مسجد سوق الغزل,The Souk El Ghzel Mosque,36.367170°,6.611813°,Constantine,
+225,La mosquée de Sidi Lakhdar,ottoman,monument religieux,مسجد سيدي الأخضر,The Sidi Lakhdar Mosque,36.367672°,6.613886°,Constantine,
+226,La mosquée de Sidi El Kettani,ottoman,monument religieux,مسجد سيدي الكتاني,The Sidi El Kettani Mosque,36.369675°,6.613278°,Constantine,
+227,Zaouia Tidjania,ottoman,monument religieux,الزاوية التجانية,Zaouia Tidjania,36.365647°,6.613833°,Constantine,
+228,Zaouia Benabderrahmane,ottoman,monument religieux,زاوية بن عبد الرحمان,Zaouia Benabderrahmane,36.369377°,6.61498°,Constantine,
+229,Zaouia Errahmania,ottoman,monument religieux,زاوية الرحمانية,Zaouia Errahmania,36.369143°,6.615009°,Constantine,
+230,Zaouia El Hansala,ottoman,monument religieux,زاوية الحنصلة,Zaouia El Hansala,36.366864°,6.613327°,Constantine,
+231,La Mosquée de Sidi Mimoune,ottoman,monument religieux,مسجد سيدي ميمون,The Sidi Mimoune Mosque,36.367261°,6.613804°,Constantine,
+232,Mosquée de Sidi Abd El Moumene,ottoman,monument religieux,مسجد سيدي عبد المومن,The Sidi Abd El Moumene Mosque,36.365077°,6.61368°,Constantine,
+233,Zaouia de Sidi Rached,médiéval,monument religieux,زاوية سيدي راشد,Zaouia de Sidi Rached,36.36233°,6.613024°,Constantine,
+234,La mosquée de l'indépendence,colonial,monument religieux,مسجد الاستقلال,The Mosque of Independence,36.361168°,6.60667°,Constantine,
+235,La foret de Djbel El Ouahch,prehistorique,site naturel,غابة جبل الوحش,Djbel El Ouahch Forest,36.39965°,6.660301°,Constantine,
+236,La foret d'El Mridj,contemporain,site naturel,غابة المريج,El Mridj Forest,36.3383°,6.6849°,Constantine,
+237,La Forêt de Chettaba,contemporain,site naturel,غابة شطابة,The Chettaba Forest,36.321088°,6.478492°,Constantine,
+238,La Forêt de Hadj Baba,contemporain,site naturel,غابة حاج بابا,The Hadj Baba Forest,36.311391°,6.55868°,Constantine,
+239,La Forêt Baâraouia,contemporain,site naturel,غابة البعراوية,Baâraouia Forest,36.278465°,6.660902°,Constantine,
+240,La Forêt d'El Mansoura,colonial,site naturel,غابة المنصورة,El Mansoura Forest,36.360276°,6.621139°,Constantine,
+241,La Forêt Draâ Annaga,contemporain,site naturel,ذراع الناقة,Draâ Annaga Forest,36.366958°,6.722176°,Constantine,
+242,Jardin Bennacer Bachir,colonial,jardin,حديقة بن ناصر بشير,Bennacer Bachir Garden,36.3664469°,6.609471°,Constantine,
+243,Jardin de Sousse,colonial,jardin,حديقة سوسة,Sousse Garden,36.369651°,6.617703°,Constantine,
+244,Jardin de bardou,contemporain,jardin,حديقة باردو,Bardou Garden,36.361696°,6.611687°,Constantine,
+245,Le Rocher,geologique,site naturel,صخر قسنطينة,The Rocher,36.374679°,6.612242°,Constantine,
+246,La vallée du Rhumel,geologique,site naturel,واد الرمال,The Rhumel Valley,36.36655°,6.6616374°,Constantine,
+247,Les Gorges du Rhumel,geologique,site naturel,أخدود الرمال,The Rhumel Gorges,36.372476°,6.613752°,Constantine,
+248,Les cascades d'eau et les berges en amont,geologique,site naturel,الشلالات والبساتين في أعالي الوادي,The Waterfalls and Upstream Rods,36.373222°,6.610177°,Constantine,
+249,La piscine de Sidi Mcid,colonial,piscine,مسبح سيدي مسيد,The Pool of Sidi M'cid,36.378551°,6.615668°,Constantine,
+250,Sanober Land,contemporain,parc d'attractions,الصنوبر لاند,Sanober Land,36.263285°,6.689051°,Constantine,
+251,Amira Land,contemporain,parc aquatique,أميرة لاند,Amira Land,36.246757°,6.547541°,Constantine,
+252,L'étoile de l'Est,contemporain,parc d'attractions,نجم الشرق,The Star of the East,36.104101°,6.934614°,Constantine,
+253,Parc National de Gouraya,contemporain,parc national,الحديقة الوطنية قورايا,Gouraya National Park,36.78495,5.01667,Béjaïa,Réserve de Biosphère du Gouraya 
+254,Les Aiguades,contemporain,plage,لي إيغواد,Aiguades,36.7667,5.0833,Béjaïa,Plage Les Aiguades
